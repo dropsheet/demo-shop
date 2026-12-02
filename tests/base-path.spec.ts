@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 
-// Previews are served under /demo-shop/<slug> (see next.config.ts). This spec runs in both CI builds: at the root,
+// Previews are served under /dropsheet/demo-shop/<slug> (see next.config.ts). This spec runs in both CI builds: at the root,
 // and under a base path. Every asset, link and client navigation must stay under the base path the page lives at.
 const basePath = (process.env.BASE_PATH ?? "").replace(/\/+$/, "");
 

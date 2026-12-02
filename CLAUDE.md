@@ -14,5 +14,5 @@ Do this for each ticket in the work order, in order, one commit per ticket:
 
 When every ticket has its commit, stop.
 
-Branch previews are served under a base path (`/demo-shop/<branch>`), so internal links use `next/link`, images use
+Branch previews are served under a base path (`/dropsheet/demo-shop/<branch>`), so internal links use `next/link`, images use
 `next/image` or an import, and no code hard-codes a root path such as `href="/"` or `src="/logo.png"`.
