@@ -1,6 +1,7 @@
 import { CartButton } from "@/app/components/Cart";
 import { HeroArt } from "@/app/components/ProductArt";
 import { ProductCard } from "@/app/components/ProductCard";
+import { SiteFooter } from "@/app/components/SiteFooter";
 import { products } from "@/app/lib/products";
 import Link from "next/link";
 import styles from "./page.module.css";
@@ -14,7 +15,7 @@ const promises = [
 export default function Home() {
   return (
     <>
-      <div className={styles.announce}>Autumn sale: selected pieces up to 25% off, while they last.</div>
+      <div id="top" className={styles.announce}>Autumn sale: selected pieces up to 25% off, while they last.</div>
 
       <header className={styles.header}>
         <Link href="/" className={styles.brand} aria-label="Fernwood Supply home">
@@ -107,6 +108,7 @@ export default function Home() {
         <span>© Fernwood Supply</span>
         <span>A demo storefront. Nothing here is for sale.</span>
       </footer>
+      <SiteFooter />
     </>
   );
 }
