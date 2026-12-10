@@ -84,6 +84,12 @@
   color: var(--accent);
 }
 
+.networkCheck {
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
 .lede {
   max-width: 44ch;
   margin: 26px 0 32px;

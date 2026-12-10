@@ -39,6 +39,7 @@ export default function Home() {
             <h1 className={styles.title}>
               Goods for <em>slow</em> evenings.
             </h1>
+            <p className={styles.networkCheck}>Network check 2026-12-10</p>
             <p className={styles.lede}>
               Linen, oak, brass and stoneware from independent makers. Built to be used every day and kept for
               decades.
